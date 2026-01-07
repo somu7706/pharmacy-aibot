@@ -1,0 +1,101 @@
+MedicineID,Name,Category,StockLevel,ExpiryDate,Location,Indications
+M100,Paracetamol 500 mg,Analgesic/Antipyretic,10,2026-12-31,Shelf A4,"Fever, Headache, Pain"
+M101,Ibuprofen 400 mg,NSAID,15,2026-12-31,Shelf A4,"Pain, Fever, Inflammation, Arthritis"
+M102,Aspirin 75 mg,NSAID/Antiplatelet,30,2026-12-31,Shelf A4,"Pain, Heart Protection, Blood Thinner"
+M103,Amoxicillin 250 mg,Antibiotic,15,2026-12-31,Shelf C1,Bacterial Infections
+M104,Azithromycin 500 mg,Antibiotic,3,2026-12-31,Shelf B1,"Throat Infection, Bacterial Infections"
+M105,Ciprofloxacin 500 mg,Antibiotic,10,2026-12-31,Shelf A5,"UTI, Bacterial Infections"
+M106,Doxycycline 100 mg,Antibiotic,14,2026-12-31,Shelf A1,"Acne, Bacterial Infections"
+M107,Metronidazole 400 mg,Antibiotic,20,2026-12-31,Shelf C3,"Dental Infections, Stomach Infection"
+M108,Cefixime 200 mg,Antibiotic,10,2026-12-31,Shelf A3,"Typhoid, Respiratory Infections"
+M109,Ceftriaxone 1 g,Antibiotic,5,2026-12-31,Shelf C4,"Severe Infections, Meningitis"
+M110,Pantoprazole 40 mg,PPI,7,2026-12-31,Shelf B3,"Acidity, Gastritis, GERD"
+M111,Omeprazole 20 mg,PPI,14,2026-12-31,Shelf A5,"Acidity, Ulcers"
+M112,Ranitidine 150 mg,H2 Blocker,20,2026-12-31,Shelf A2,"Acidity, Heartburn"
+M113,Famotidine 20 mg,H2 Blocker,10,2026-12-31,Shelf A2,Acidity
+M114,Domperidone 10 mg,Antiemetic,15,2026-12-31,Shelf B3,"Nausea, Vomiting"
+M115,Ondansetron 4 mg,Antiemetic,10,2026-12-31,Shelf C5,"Nausea, Vomiting (Chemo induced)"
+M116,Cetirizine 10 mg,Antihistamine,10,2026-12-31,Shelf A1,"Allergy, Runny Nose, Itching"
+M117,Loratadine 10 mg,Antihistamine,7,2026-12-31,Shelf A5,Allergy
+M118,Levocetirizine 5 mg,Antihistamine,10,2026-12-31,Shelf A4,"Allergy, Runny Nose, Itching"
+M119,Montelukast 10 mg,Leukotriene Antagonist,10,2026-12-31,Shelf C5,"Asthma, Allergy"
+M120,Vitamin C 500 mg,Supplement,20,2026-12-31,Shelf C3,"Immunity, Scurvy"
+M121,Vitamin D3 60000 IU,Supplement,4,2026-12-31,Shelf C2,"Bone Health, Vitamin D Deficiency"
+M122,Calcium carbonate 500 mg,Supplement,30,2026-12-31,Shelf B2,Bone Strength
+M123,Iron tablets,Supplement,30,2026-12-31,Shelf B5,"Anemia, Iron Deficiency"
+M124,Folic acid 5 mg,Supplement,20,2026-12-31,Shelf C3,"Anemia, Pregnancy Support"
+M125,Multivitamin capsules,Supplement,30,2026-12-31,Shelf C1,"Immunity, Scurvy"
+M126,Zinc tablets,Supplement,20,2026-12-31,Shelf B1,"Immunity, Diarrhea"
+M127,ORS sachets,Electrolyte,10,2026-12-31,Shelf C3,Dehydration
+M128,Paracetamol syrup,Analgesic/Antipyretic,60,2026-12-31,Shelf B4,"Fever, Headache, Pain"
+M129,Cough syrup,Cough Syrup,100,2026-12-31,Shelf B1,Cough
+M130,Ambroxol syrup,Expectorant,100,2026-12-31,Shelf A2,"Wet Cough, Phlegm"
+M131,Salbutamol syrup,Bronchodilator,60,2026-12-31,Shelf A4,"Asthma, Breathing Difficulty"
+M132,Antacid syrup,Antacid,170,2026-12-31,Shelf B4,"Heartburn, Acidity"
+M133,Lactulose syrup,Laxative,200,2026-12-31,Shelf C1,Constipation
+M134,Insulin injection,Antidiabetic,1,2026-12-31,Shelf B5,Diabetes Type 1/2
+M135,Metformin 500 mg,Antidiabetic,30,2026-12-31,Shelf B3,"Diabetes Type 2, PCOS"
+M136,Glimepiride 2 mg,Antidiabetic,30,2026-12-31,Shelf C4,Diabetes Type 2
+M137,Amlodipine 5 mg,Antihypertensive,30,2026-12-31,Shelf A1,High Blood Pressure
+M138,Losartan 50 mg,Antihypertensive,30,2026-12-31,Shelf C3,High Blood Pressure
+M139,Atenolol 50 mg,Antihypertensive,30,2026-12-31,Shelf B2,"High Blood Pressure, Angina"
+M140,Hydrochlorothiazide 25 mg,Diuretic,20,2026-12-31,Shelf C5,"Hypertension, Edema"
+M141,Furosemide 40 mg,Diuretic,15,2026-12-31,Shelf A1,"Edema, Fluid Retention"
+M142,Atorvastatin 10 mg,Statin,30,2026-12-31,Shelf B2,"Cholesterol, Heart Health"
+M143,Rosuvastatin 10 mg,Statin,30,2026-12-31,Shelf B1,Cholesterol
+M144,Clopidogrel 75 mg,Antiplatelet,30,2026-12-31,Shelf A3,Prevent Heart Attack/Stroke
+M145,Warfarin 5 mg,Anticoagulant,10,2026-12-31,Shelf A1,Blood Clot Prevention
+M146,Heparin injection,Anticoagulant,5,2026-12-31,Shelf A3,Hospital Blood Conservation
+M147,Diclofenac 50 mg,NSAID,10,2026-12-31,Shelf B2,"Severe Pain, Joint Pain"
+M148,Aceclofenac 100 mg,NSAID,10,2026-12-31,Shelf B2,"Arthritis, Pain"
+M149,Naproxen 250 mg,NSAID,10,2026-12-31,Shelf A3,"Migraine, Joint Pain"
+M150,Tramadol 50 mg,Opioid Analgesic,10,2026-12-31,Shelf C3,Severe Pain
+M151,Morphine injection,Opioid Analgesic,2,2026-12-31,Shelf C2,Extreme Pain
+M152,Diazepam 5 mg,Benzodiazepine,10,2026-12-31,Shelf C2,"Anxiety, Seizures"
+M153,Alprazolam 0.5 mg,Benzodiazepine,10,2026-12-31,Shelf C2,"Anxiety, Panic"
+M154,Clonazepam 0.5 mg,Benzodiazepine,10,2026-12-31,Shelf A1,"Epilepsy, Anxiety"
+M155,Sertraline 50 mg,SSRI,30,2026-12-31,Shelf C4,"Depression, Anxiety"
+M156,Fluoxetine 20 mg,SSRI,30,2026-12-31,Shelf C4,"Depression, OCD"
+M157,Amitriptyline 10 mg,TCA,20,2026-12-31,Shelf A1,"Neuropathic Pain, Depression, Migraine"
+M158,Risperidone 2 mg,Antipsychotic,20,2026-12-31,Shelf A5,Schizophrenia
+M159,Olanzapine 5 mg,Antipsychotic,20,2026-12-31,Shelf A5,"Bipolar, Schizophrenia"
+M160,Haloperidol 5 mg,Antipsychotic,10,2026-12-31,Shelf C5,Psychosis
+M161,Levetiracetam 500 mg,Antiepileptic,20,2026-12-31,Shelf A5,Epilepsy
+M162,Phenytoin 100 mg,Antiepileptic,30,2026-12-31,Shelf B5,Seizures
+M163,Valproate 200 mg,Antiepileptic,20,2026-12-31,Shelf B5,"Epilepsy, Bipolar"
+M164,Carbamazepine 200 mg,Antiepileptic,20,2026-12-31,Shelf A3,"Nerve Pain, Seizures"
+M165,Paracetamol injection,Analgesic/Antipyretic,5,2026-12-31,Shelf B1,"Fever, Headache, Pain"
+M166,Normal saline,IV Fluid,500,2026-12-31,Shelf C1,Dehydration
+M167,Ringer lactate,IV Fluid,500,2026-12-31,Shelf A3,"Trauma, Dehydration"
+M168,Dextrose 5%,IV Fluid,500,2026-12-31,Shelf A1,"Low Sugar, Energy"
+M169,Insulin syringe,Antidiabetic,10,2026-12-31,Shelf A3,Diabetes Type 1/2
+M170,Syringe 5 ml,Consumable,20,2026-12-31,Shelf B2,Injection
+M171,Surgical gloves,Consumable,50,2026-12-31,Shelf C4,Safety
+M172,Face masks,Consumable,100,2026-12-31,Shelf C5,Safety
+M173,Hand sanitizer,Disinfectant,500,2026-12-31,Shelf A2,Hygiene
+M174,Betadine solution,Antiseptic,100,2026-12-31,Shelf A1,Wound Cleaning
+M175,Chlorhexidine solution,Antiseptic,100,2026-12-31,Shelf A5,Cleaning
+M176,Hydrogen peroxide,Antiseptic,100,2026-12-31,Shelf B5,Wound Cleaning
+M177,Neomycin ointment,Antibiotic Ointment,15,2026-12-31,Shelf C2,Skin Infection
+M178,Mupirocin ointment,Antibiotic Ointment,10,2026-12-31,Shelf C5,Skin Infection
+M179,Clotrimazole cream,Antifungal,20,2026-12-31,Shelf A4,"Ringworm, Fungal Infection"
+M180,Ketoconazole shampoo,Antifungal,100,2026-12-31,Shelf A3,Dandruff
+M181,Fluconazole 150 mg,Antifungal,2,2026-12-31,Shelf A2,Yeast Infection
+M182,Acyclovir 400 mg,Antiviral,10,2026-12-31,Shelf C1,"Herpes, Chickenpox"
+M183,Oseltamivir 75 mg,Antiviral,10,2026-12-31,Shelf A3,"Flu, Influenza"
+M184,Ivermectin 12 mg,Antiparasitic,2,2026-12-31,Shelf A1,"Worms, Scabies"
+M185,Albendazole 400 mg,Antiparasitic,1,2026-12-31,Shelf C3,Worms
+M186,Meclizine 25 mg,Antihistamine,10,2026-12-31,Shelf A1,"Motion Sickness, Vertigo"
+M187,Dimercaprol injection,Antidote,2,2026-12-31,Shelf B5,Heavy Metal Poisoning
+M188,Activated charcoal,Antidote,10,2026-12-31,Shelf A1,Poisoning
+M189,Oral rehydration salts,Electrolyte,20,2026-12-31,Shelf C4,Dehydration
+M190,Eye drops (antibiotic),Eye Care,10,2026-12-31,Shelf A2,Eye Infection
+M191,Artificial tears,Eye Care,10,2026-12-31,Shelf C4,Dry Eyes
+M192,Ear drops,Ear Care,10,2026-12-31,Shelf C4,Ear Pain/Wax
+M193,Nasal spray,Nasal Decongestant,15,2026-12-31,Shelf A1,Blocked Nose
+M194,Saline nasal drops,General,10,2026-12-31,Shelf B4,Consult Pharmacist
+M195,Prednisolone 5 mg,Steroid,10,2026-12-31,Shelf B4,"Allergy, Inflammation"
+M196,Hydrocortisone injection,Steroid,5,2026-12-31,Shelf A1,"Allergy, Shock"
+M197,Dexamethasone injection,Steroid,5,2026-12-31,Shelf A3,Inflammation
+M198,Betamethasone ointment,Steroid,15,2026-12-31,Shelf B5,Eczema
+M199,Antifungal powder,Antifungal,50,2026-12-31,Shelf B1,Fungal Infection
